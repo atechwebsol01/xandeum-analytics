@@ -66,7 +66,7 @@ export function JupiterSwap() {
         window.Jupiter.init({
           displayMode: "integrated",
           integratedTargetId: "jupiter-terminal",
-          endpoint: process.env.NEXT_PUBLIC_HELIUS_RPC_URL || "https://mainnet.helius-rpc.com/?api-key=YOUR_HELIUS_API_KEY",
+          endpoint: process.env.NEXT_PUBLIC_HELIUS_RPC_URL || "https://api.mainnet-beta.solana.com",
           strictTokenList: false,
           defaultExplorer: "solscan",
           formProps: {
